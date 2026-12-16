@@ -1,0 +1,47 @@
+{
+  "username": "moamen-ibrahim",
+  "name": "MOAMEN",
+  "role": "Front-end developer, building with React and Next.js",
+  "location": "CAIRO, EGYPT",
+  "photo": "profile/assets/photo.jpg",
+
+  "about": [
+    { "message": "Published NOVA, a React e-commerce storefront demo", "date": "2026-12-10" },
+    { "message": "Shipped HAVEN, a Next.js real-estate discovery demo", "date": "2026-12-09" },
+    { "message": "Built AUREL Dental Studio, a one-page clinic site", "date": "2026-12-08" },
+    { "message": "Created this GitHub profile and my first repos", "date": "2026-12-08" }
+  ],
+
+  "stack": ["HTML5", "CSS3", "JavaScript", "React", "Next.js", "Bootstrap", "Figma", "Vercel"],
+
+  "projects": [
+    {
+      "name": "NOVA",
+      "url": "https://github.com/moamen-ibrahim/nova-ecommerce",
+      "description": "React storefront demo: shop, product pages, wishlist, bag and a simulated checkout.",
+      "language": "JavaScript",
+      "tags": ["React", "Vite", "E-commerce"]
+    },
+    {
+      "name": "HAVEN",
+      "url": "https://github.com/moamen-ibrahim/haven",
+      "description": "Next.js real-estate demo: filters, shortlist, 3-way compare and a savings planner.",
+      "language": "JavaScript",
+      "tags": ["Next.js", "Leaflet", "Motion"]
+    },
+    {
+      "name": "AUREL Dental Studio",
+      "url": "https://github.com/moamen-ibrahim/aurel-dental-studio",
+      "description": "One-page dental clinic site: services, doctors, testimonials and WhatsApp booking.",
+      "language": "JavaScript",
+      "tags": ["React", "Vite", "Responsive"]
+    }
+  ],
+
+  "links": {
+    "github": "https://github.com/moamen-ibrahim",
+    "linkedin": "https://www.linkedin.com/in/mo-men-ibrahim-7a0297308",
+    "instagram": "https://www.instagram.com/moamen.dev",
+    "tiktok": "https://www.tiktok.com/@moamen.dev"
+  }
+}

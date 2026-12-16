@@ -1,16 +1,19 @@
-## Hi there 👋
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img src="profile/cards/header-dark.svg" alt="MOAMEN — Front-end developer, building with React and Next.js, CAIRO, EGYPT" width="100%"></picture></p>
 
-<!--
-**moamen-ibrahim/moamen-ibrahim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img src="profile/cards/about-dark.svg" alt="About — recent work as a git log graph" width="100%"></picture></p>
 
-Here are some ideas to get you started:
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img src="profile/cards/stack-dark.svg" alt="Stack — 8 tools" width="100%"></picture></p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" alt="Stats — 4 commits, 0 PRs, 0 issues, 0 stars, 3 repos" width="49%"></picture><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" alt="Languages — JavaScript 79.4%, CSS 20.0%, HTML 0.6%" width="49%"></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" alt="Contributions — 4 total, current streak 0 days, longest 3 days" width="100%"></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-light.svg"><img src="profile/cards/projects-dark.svg" alt="Projects — 3 repositories" width="100%"></picture></p>
+
+<p align="center"><a href="https://github.com/moamen-ibrahim/nova-ecommerce"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img src="profile/cards/project-1-dark.svg" alt="NOVA — React storefront demo: shop, product pages, wishlist, bag and a simulated checkout." width="49%"></picture></a><a href="https://github.com/moamen-ibrahim/haven"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg"><img src="profile/cards/project-2-dark.svg" alt="HAVEN — Next.js real-estate demo: filters, shortlist, 3-way compare and a savings planner." width="49%"></picture></a></p>
+
+<p align="center"><a href="https://github.com/moamen-ibrahim/aurel-dental-studio"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg"><img src="profile/cards/project-3-dark.svg" alt="AUREL Dental Studio — One-page dental clinic site: services, doctors, testimonials and WhatsApp booking." width="49%"></picture></a></p>
+
+<p align="center"><a href="https://github.com/moamen-ibrahim"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-github-light.svg"><img src="profile/cards/link-github-dark.svg" alt="GitHub — https://github.com/moamen-ibrahim" width="23%"></picture></a><a href="https://www.linkedin.com/in/mo-men-ibrahim-7a0297308"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-linkedin-light.svg"><img src="profile/cards/link-linkedin-dark.svg" alt="LinkedIn — https://www.linkedin.com/in/mo-men-ibrahim-7a0297308" width="23%"></picture></a><a href="https://www.instagram.com/moamen.dev"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-instagram-light.svg"><img src="profile/cards/link-instagram-dark.svg" alt="Instagram — https://www.instagram.com/moamen.dev" width="23%"></picture></a><a href="https://www.tiktok.com/@moamen.dev"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-tiktok-light.svg"><img src="profile/cards/link-tiktok-dark.svg" alt="TikTok — https://www.tiktok.com/@moamen.dev" width="23%"></picture></a></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img src="profile/cards/footer-dark.svg" alt="Footer — git push origin main, everything up-to-date" width="100%"></picture></p>
